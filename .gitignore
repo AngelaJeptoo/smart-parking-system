@@ -1,0 +1,7 @@
+build/
+dist/
+nbproject/private/
+nbproject/
+*.class
+*.log
+mysql-connector-j-*.jar
