@@ -3,7 +3,11 @@
 project description: A desktop-based parking management system built with Java, Java Swing, and MySQL. Designed to solve the real-world problem of manual parking lot management by digitizing vehicle check-in/check-out, slot tracking, and parking history — all through an intuitive GUI accessible to non-technical staff.
 <img width="1119" height="717" alt="image" src="https://github.com/user-attachments/assets/2b976a09-083a-4a52-933c-ea8ece019538" />
 <img width="1037" height="768" alt="image" src="https://github.com/user-attachments/assets/bb74c0f6-c1f8-45ce-aca5-2968495f9ccf" />
-<img width="1145" height="683" alt="image" src="https://github.com/user-attachments/assets/5ee4f1d2-d863-482c-9e71-822324c11907" />
+<img width="811" height="633" alt="image" src="https://github.com/user-attachments/assets/564c9e68-986c-4ee4-b90b-d8ff8cbe1a03" />
+<img width="802" height="491" alt="image" src="https://github.com/user-attachments/assets/4a59c621-de5d-4d5d-a91f-481bd448a74a" />
+<img width="838" height="506" alt="image" src="https://github.com/user-attachments/assets/e6681ca6-5766-4e4c-a4fe-0305734892c8" />
+
+
 
 
 
